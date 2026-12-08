@@ -9,7 +9,7 @@
         The original name of the file that comes from the
         submitter of the document or the URL where the document has been fetched.
         These days it is automatically added by the add_files_to_corpus tool.
-        https://giellalt.uit.no/ling/CorpusTools.html#add_files_to_corpus
+        https://divvun.github.io/CorpusTools/scripts/add_files_to_corpus/
     -->
     <xsl:variable name="filename" select="'http://www.humanrights.gov.se/dynamaster/file_archive/081106/f1e2399d05c053a8c093e359d000c97c/Rekspr%E5kstadgan20060927-%20sydsamiska.pdf'"/>
     <xsl:variable name="text_encoding" select="''"/>
